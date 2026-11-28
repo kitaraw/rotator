@@ -1,0 +1,23 @@
+# Python cache and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# WireGuard configuration files may contain private and pre-shared keys.
+# Never commit them, including renamed or backup copies.
+*.conf
+*.conf.*
+!configs/.gitkeep
+
+# Local logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
